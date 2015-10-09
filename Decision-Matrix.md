@@ -1,12 +1,12 @@
 To determine which project we wanted, we made a list of project ideas and then rated them on their complexity and coolness. To do this, we used a scale from one to ten for both criteria based on the following ratings:
 
-Complexity
-    1: (Hardest) Class Boy Project. Used complex wireless protocol and managed many devices. 
+Complexity <br>
+    1: (Hardest) Class Boy Project. Used complex wireless protocol and managed many devices.<br> 
    10: (Easiest) The Dice Game. This is a project that sits on the shelf of Radioshack with a 6+ year old rating on the box. 
 
-Coolness
-    1: (Lamest) The Dice Game. The project box sits on the shelf at Radioshack for many years since actual dice are cooler. 
-   10: (Coolest) Bicycle Turn Signals Synced with Google Maps. Serves a practical purpose and employs a large stack of cool technology.
+Coolness<br>
+    1: (Lamest) The Dice Game. The project box sits on the shelf at Radioshack for many years since actual dice are cooler. <br>
+   10: (Coolest) Bicycle Turn Signals Synced with Google Maps. Serves a practical purpose and employs a large stack of cool technology.<br>
 
 Spirit of the Class:
 On top of this, we also asked if the project applied to the spirit of ECE411. That is, it utilizes the principles of Industrial Design. Yes or No rating.   
