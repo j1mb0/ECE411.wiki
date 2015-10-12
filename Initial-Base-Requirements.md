@@ -1,5 +1,3 @@
-# Initial Base Requirements
-
 <UL>
 <B>Lamp using LED.</B>
 <LI>Approximately 40W equivalent illumination.
