@@ -1,6 +1,6 @@
 <UL>
 <B>Lamp using LED.</B>
-<LI>Approximately 40W equivalent illumination.
+<LI>Approximately 60W equivalent illumination.
 </UL>
 
 <UL>
