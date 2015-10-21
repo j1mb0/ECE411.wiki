@@ -1,9 +1,4 @@
 <UL>
-<B>Lamp using LED.</B>
-<LI>Approximately 60W equivalent illumination.
-</UL>
-
-<UL>
 <B>On/Off capabilities.</B>
 <LI>Motion sensitive activity.
 <UL>
@@ -50,14 +45,13 @@
 <UL>
 <LI>Sensitivity between minimum distance for sensor and 12"
 <LI>Dimming to 10% max illumination
-<LI>On/Off response time < 10ms
+<LI>On/Off response time &lt; 10ms
 </UL>
 </UL>
-
 
 <UL>
 <B>Cost</B>
-<LI>Total prototype cost < $100
+<LI>Total prototype cost &lt; $100
 </UL>
 
 <UL>
@@ -66,22 +60,6 @@
 <LI>Not waterproof
 </UL>
 
-o	Equivalent of a 60W incandescent bulb
-o	On/Off
-o	Illumination variability control
-o	Uses standard 120V outlet for illumination and to charge battery
-	Battery must last 2 hours under full illumination
-	Charges battery while lamp is on or off
--	Touch Free
-o	All functions controlled via motion detection
-	Sensitivity between minimum distance for sensor and 12”
-	Dimming to 10% max illumination
-	On/Off response time < 10ms
--	Cost
-o	Total prototype cost < $100
--	Operational Environment
-o	Inside and outside
-o	Not waterproof
 
 Total development budget for a single prototype will not exceed $100
 The lamp must operate in environments with temperatures between 0F and 120F
