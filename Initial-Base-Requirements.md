@@ -10,7 +10,7 @@
 <B>Brightness control.</B>
 <LI>Motion sensitive activity.
 <UL>
-<LI>Adjustable based on hand motion in a 12" range starting from the minimum distance for the sensor.
+<LI>Adjustable based on distance measurements in a 12" range starting from the minimum distance for the sensor.
 <UL>
 <LI>Decreasing distance decreases illumination.
 <LI>Increasing distance increases illumination.
