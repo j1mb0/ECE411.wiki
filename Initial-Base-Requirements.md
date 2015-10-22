@@ -13,16 +13,12 @@
             Lamp response time less than 10 ms.
         </li>
     </ul>
-</ul>
-<p>
-    · The device can be turned on or off using motion detection.
-</p>
-<ul type="disc">
-    <ul type="circle">
-        <li>
-            Accuracy within 12" beyond the minimum distance for the sensor.
-        </li>
-    </ul>
+    <li>
+        The device will be turned on or off using motion detection.
+    </li>
+    <li>
+    Accuracy within 12" beyond the minimum distance for the sensor.
+    </li>
     <li>
         Illumination variability control based on distance from sensor.
     </li>
