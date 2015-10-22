@@ -29,7 +29,7 @@
 
 <UL>
 <B>Lamp using LED.</B>
-<LI>Approximately 60W equivalent illumination.
+<LI>Approximately 60W incandescent equivalent illumination.
 <LI>On/Off
 <LI>Illumination variability control
 <LI>Uses standard 120V outlet for illumination and to charge battery
