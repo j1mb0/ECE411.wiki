@@ -30,22 +30,22 @@
         </li>
         <ul type="square">
             <li>
-                Decreasing distance decreases illumination (10 % minimum).
+                Decreasing distance decreases illumination down to 10% of maximum.
             </li>
             <li>
-                Increasing distance increases illumination (100% maximum).
+                Increasing distance increases illumination up to 100% of maximum.
             </li>
         </ul>
     </ul>
     <li>
-        Uses standard 120V outlet for illumination and to charge battery
+        Uses standard 120V outlet for illumination and charging of battery.
     </li>
     <ul type="circle">
         <li>
-            Battery must last 2 hours under full illumination
+            Battery must last 2 hours under full illumination.
         </li>
         <li>
-            Charges battery while lamp is on or off
+            Battery will charge if plugged in while lamp is on or off.
         </li>
     </ul>
 </ul>
@@ -54,7 +54,7 @@
 </p>
 <ul type="disc">
     <li>
-        Cost for a single prototype will be less than $100
+        Cost for a single prototype will be less than $100.
     </li>
 </ul>
 <p>
