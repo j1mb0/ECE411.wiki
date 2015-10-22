@@ -2,7 +2,7 @@
 <B>On/Off capabilities.</B>
 <LI>Motion sensitive activity.
 <UL>
-<LI>Accuracy within 12 inches of sensor.
+<LI>Accuracy within 12" beyond the minimum distance the for sensor.
 </UL>
 </UL>
 
@@ -66,6 +66,6 @@
 
 <UL>
 <B>Manufacturing</B>
-<LI>The design must be manufactured on a printed circuit board (PCB) with an area between >9cm^2 and <900cm^2 and no linear dimensions <2cm or >30cm
-<LI>The lamp should have an enclosure
+<LI>The design must be manufactured on a printed circuit board (PCB) with an area between >9cm^2 and <900cm^2 and no linear dimensions < 2cm or > 30cm
+<LI>The lamp should have an enclosure.
 </UL>
