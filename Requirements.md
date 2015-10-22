@@ -1,4 +1,8 @@
 <p>
+Current Date 10/22/2015. Version 1.0 
+</p>
+
+<p>
     <strong>Lamp Features</strong>
 </p>
 <ul type="disc">
