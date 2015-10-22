@@ -14,7 +14,7 @@
         </li>
     </ul>
     <li>
-        The device will be turned on or off using motion detection.
+        The device will be turned on and off using motion detection.
     </li>
     <ul type="circle">
         <li>
