@@ -28,7 +28,7 @@
 
 
 <UL>
-<B>Lamp using LED.</B>
+<B>Illumination Features</B>
 <LI>Approximately 60W incandescent equivalent illumination.
 <LI>On/Off
 <LI>Illumination variability control
