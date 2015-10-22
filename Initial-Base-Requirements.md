@@ -16,9 +16,11 @@
     <li>
         The device will be turned on or off using motion detection.
     </li>
-    <li>
-    Accuracy within 12" beyond the minimum distance for the sensor.
-    </li>
+    <ul type="circle">
+        <li>
+            Accuracy within 12" beyond the minimum distance for the sensor.
+        </li>
+    </ul>
     <li>
         Illumination variability control based on distance from sensor.
     </li>
