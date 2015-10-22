@@ -12,8 +12,8 @@
 <UL>
 <LI>Adjustable based on hand motion in a 12" range starting from the minimum distance for the sensor.
 <UL>
-<LI>12” to 0” decreases illumination.
-<LI>0” to 12” increases illumination.
+<LI>Decreasing distance decreases illumination.
+<LI>Increasing distance increases illumination.
 </UL>
 </UL>
 </UL>
