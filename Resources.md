@@ -13,4 +13,5 @@ Parts:
 We should order from China ASAP!
 
 Code:
+
 <a href="https://balau82.wordpress.com/2011/03/29/programming-arduino-uno-in-pure-c/"> Bare-metal ATMEGA328PU example </a>
