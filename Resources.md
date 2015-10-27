@@ -10,6 +10,10 @@ Parts:
 
 <a href="http://www.digikey.com/product-detail/en/XQDAWT-00-0000-00000HDE5/XQDAWT-00-0000-00000HDE5TR-ND/3979868">Digikey 1W 100 Lumens: 50 for $50 </a>
 
+<a href="http://www.ebay.com/itm/10-pcs-IC-ATMEL-TQFP-32-ATMEGA328P-AU-MEGA328P-AU-ATMEGA328P-MEGA328P-/181728388776?hash=item2a4fdb26a8:g:fBwAAOSwBahVC-e8"> 10 Surface Mount ATMEGA328 for $15 From China </a>
+
+<a href="http://www.digikey.com/product-detail/en/ATMEGA328-AUR/ATMEGA328-AURCT-ND/3440951"> Digikey Surface Mount ATMEGA328 5 for $15 </a>
+
 We should order from China ASAP!
 
 Code:
