@@ -10,6 +10,8 @@ Data Sheets:
 
 Purchase Parts: 
 
+<a href="http://www.digikey.com/scripts/DkSearch/dksus.dll?Detail&itemSeq=183023285&uq=635820756518288438"> The LED Driver we need to figure out! </a>
+
 <a href="http://www.digikey.com/product-detail/en/LM1085ISX-5.0%2FNOPB/296-35391-1-ND/3739095"> LM1085 5V 3A Enough to drive 10 1W LEDs </a>
 
 <a href="http://www.digikey.com/product-detail/en/GRM31CD80J107ME39L/490-10525-1-ND/5026461"> The cheapest caps I could find. Too small? </a>
