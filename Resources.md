@@ -10,6 +10,8 @@ Data Sheets:
 
 Purchase Parts: 
 
+<a href="http://www.digikey.com/product-detail/en/GRM31CD80J107ME39L/490-10525-1-ND/5026461"> The cheapest caps I could find. Too small? </a>
+
 <a href="http://www.ebay.com/itm/10-50-100pcs-1W-3W-High-Power-cool-White-Warm-White-LED-Beads-Lamp-diodes-/321351747638?var=&hash=item4ad20e8836:m:myFT9DgSHWaMQVdx-30JfJQ">1W 100 Lumens: 50 for $5, 3W 200 Lumens: 50 for $10 Ships from China 3 Weeks Wait </a>
 
 <a href="http://www.digikey.com/product-detail/en/XQDAWT-00-0000-00000HDE5/XQDAWT-00-0000-00000HDE5TR-ND/3979868">Digikey 1W 100 Lumens: 50 for $50 </a>
