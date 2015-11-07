@@ -86,4 +86,4 @@ There are really cheap single cell chargers out there using the TP4056 chip.
 
 Using a boost regulator to take the 5 V output of the usb battery backup to the voltage we want. $$$ or more complicated than a charging circuit. 
 
-
+Eschew batteries altogether and get a nice <a href="http://www.amazon.com/Super-Power-Supply%C2%AE-Adapter-5-5x2-1mm/dp/B00DHP4WPO/ref=br_lf_m_nv2mfrtvqz564tk_1_1_ttl/178-4287780-1562044?ie=UTF8&s=pc"> 15v 1A wall wart. </a>
