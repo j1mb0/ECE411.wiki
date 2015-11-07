@@ -17,8 +17,29 @@ Pros: High efficiency.
 
 Cons:
 More difficult design. 
-Best when input voltage is >= output voltage. 
+Best when input voltage is >= output voltage. (this is especially true for the <a href="http://www.ti.com/lit/ds/symlink/tps61161a.pdf"> LED Driver </a> that our current schematic uses)
 
+Let me talk briefly about the TPS61161 LED Driver that we included in our design. I probably should not have pinned all my hopes on this device. 
+
+This device follows the constant current output design, with some devilry involved so that it can 'remove' the Input Voltage >= Output Voltage requirement. That is why I chose this device. However, I refer to the device mechanics as devilry because it is for our purposes a lie. The output current, at an extremely abstract and optimistic view, is determined by:
+
+Iout = (Vin * Ilim)/Vout
+Where:
+Iout = output current (desired 350 mA)
+Vin  = Input Voltage  (desired 5 V)
+Ilim = Output current limit (.7)
+Vout = Output Voltage (basically 3.6 x number of LEDs in series)
+
+As Vin increases, Iout increases. As Vout increases, Iout decreases. 
+
+If I solve for Vout, I can find out how many LEDs I can drive in series. 
+Vout = (Vin * Ilim)/Iout
+Vout = (5 * .7)/.35
+Vout = 10
+Vout / 3.6 = 2.7 so 2 LEDs.
+
+
+ 
 
 # How to power:
 
