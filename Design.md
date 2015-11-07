@@ -76,9 +76,14 @@ Extending this further, if we go for 4 18650 batteries, that is 4 LEDs per line.
 
 The obvious downside of using the 18650 batteries is we need to use a charging circuit. 
 
+## Battery charging circuits
+
+There are really cheap single cell chargers out there using the TP4056 chip. 
+<a href="http://budgetlightforum.com/node/34765"> Here's a hack that makes a dual cell charger out of two of the chips </a>
+
+
 # Alternatives
 
 Using a boost regulator to take the 5 V output of the usb battery backup to the voltage we want. $$$ or more complicated than a charging circuit. 
-
 
 
