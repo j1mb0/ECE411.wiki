@@ -52,11 +52,11 @@ Let us also assume we are using 1W LEDs that use 350 mAh and have a forward volt
 If we string the LEDs in series, the max current we will draw is 350 mAh. For a 2600 mAh battery, this will last 5.2 hours according to the <a href="http://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-battery-life"> Digikey Battery Life Calculator <a>. At 5V, we can only have 1 LED in series.
 
 Now we if run the LEDs in parallel, the battery life is affected as such:
-2 x 350 = 700 mA: 2.6 Hours
-3 x 350 = 1050mA: 1.7 Hours
-4 x 350 = 1400mA: 1.3 Hours
-...
-8 x 350 = 2800mA: .65 Hours
+1. 2 x 350 = 700 mA: 2.6 Hours
+2. 3 x 350 = 1050mA: 1.7 Hours
+3. 4 x 350 = 1400mA: 1.3 Hours
+4. ...
+7. x 350 = 2800mA: .65 Hours
 
 Example Setup:
 If we want the lamp the run for 30 minutes on the battery charge and produce 800 Lumens, we can use 8 very simple PWM controlled constant current source driven LEDs in parallel off of the 5 V output from the battery. Because 5 V leaves 1.4 V leftover after the forward voltage drop, there will be a considerable drop in efficiency as this voltage gets dissipated across the MOSFET. There are ways to compensate for this.
