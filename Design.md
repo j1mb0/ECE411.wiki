@@ -26,23 +26,20 @@ This device follows the constant current output design, with some devilry involv
 Iout = (Vin * Ilim)/Vout
 
 Where:
-<li>
-Iout = output current (desired 350 mA)
-Vin  = Input Voltage  (desired 5 V)
-Ilim = Output current limit (.7)
-Vout = Output Voltage (basically 3.6 x number of LEDs in series)
-</li>
+
+1. Iout = output current (desired 350 mA)
+2. Vin  = Input Voltage  (desired 5 V)
+3. Ilim = Output current limit (.7)
+4. Vout = Output Voltage (basically 3.6 x number of LEDs in series)
+
 As Vin increases, Iout increases. As Vout increases, Iout decreases. 
 
 If I solve for Vout, I can find out how many LEDs I can drive in series. 
-<li>
-Vout = (Vin * Ilim)/Iout
-Vout = (5 * .7)/.35
-Vout = 10
-Vout / 3.6 = 2.7 so 2 LEDs.
-</li>
 
- 
+1. Vout = (Vin * Ilim)/Iout
+2. Vout = (5 * .7)/.35
+3. Vout = 10
+4. Vout / 3.6 = 2.7 so 2 LEDs. 
 
 # How to power:
 
