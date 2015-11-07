@@ -41,9 +41,17 @@ If I solve for Vout, I can find out how many LEDs I can drive in series.
 3. Vout = 10
 4. Vout / 3.6 = 2.7 so 2 LEDs. 
 
+To get our LED lamp at 800 Lumens, we will need 4 of these chips + their respective components. I have not priced this out yet, but I am getting the feeling it is getting expensive ($8 at a minimum)
+
+Let me look at other options:
+Simply building the Constant Current source ourselves using resistors and mosfets. $1 per line. Need Vin > Vout for each line. 
+<a href="http://www.luxdrive.com/content/4015-BoostPuck.pdf"> Buckpuck! </a> $$$ (~$21+) , needs digital pot to dim, and low efficiency at 5V.
+
+Okay, so Vin is a big deal. Here's research on this subject.
+
 # How to power:
 
-Our requirements quote battery usage. How does the design of our LED array effect the battery...
+First of all, our requirements quote battery usage. How does the design of our LED array effect the battery...
 
 Let us assume we use a nice <a href="http://www.monoprice.com/Product?p_id=9752&gclid=CjwKEAiA3_axBRD5qKDc__XdqQ0SJAC6lecApnMrjYfJgsY17Ept5_Qg1Y32mPC3rvnCt4ct21slXxoC-Wfw_wcB">2600mAh usb rechargeable backup battery pack </a>. This is quite obviously the easiest and most likely path we will take.
 
@@ -62,6 +70,15 @@ Now we if run the LEDs in parallel, the battery life is affected as such:
 Example Setup:
 If we want the lamp the run for 30 minutes on the battery charge and produce 800 Lumens, we can use 8 very simple PWM controlled constant current source driven LEDs in parallel off of the 5 V output from the battery. Because 5 V leaves 1.4 V leftover after the forward voltage drop, there will be a considerable drop in efficiency as this voltage gets dissipated across the MOSFET. There are ways to compensate for this.
 
-Now, let us assume the same LEDs but we use 2 x 18650 3.7 V 2600mAh batteries in series. This results in 7.4 V 2600 mAh. The immediate benefit of this setup is that we gain the ability to have 2 LEDs in series. 
-      
+Now, let us assume the same LEDs but we use 2 x 18650 3.7 V 2600mAh batteries in series. This results in 7.4 V 2600 mAh. The immediate benefit of this setup is that we gain the ability to have 2 LEDs in series. Thus our requirements of 800 lumens results in 4 LED lines at 350 mAh each, resulting in 1.3 hours of battery life. 
+
+Extending this further, if we go for 4 18650 batteries, that is 4 LEDs per line. Then we only need two lines, and get a whopping 2.6 hours of battery life. 
+
+The obvious downside of using the 18650 batteries is we need to use a charging circuit. 
+
+# Alternatives
+
+Using a boost regulator to take the 5 V output of the usb battery backup to the voltage we want. $$$ or more complicated than a charging circuit. 
+
+
 
