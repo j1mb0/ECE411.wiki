@@ -33,11 +33,11 @@ Now we have a counter, and some logic that compares the largest weighted bit cur
 
 So for:
 
-1. CounterValue   1 = BitAdr 0 = 0  LED OFF
-2. CounterValue   5 = BitAdr 2 = 0  LED OFF
-3. CounterValue  34 = BitAdr 5 = 0  LED OFF
-4. CounterValue 128 = BitAdr 7 = 1  LED ON
-5. CounterValue 234 = BitAdr 7 = 1  LED ON
+1. CounterValue   1 = <b>1</b>000 0000 = BitAdr 0 = 0  LED OFF
+2. CounterValue   5 = 10<b>1</b>0 0000 = BitAdr 2 = 0  LED OFF
+3. CounterValue  34 = 0100 <b>1</b>000 = BitAdr 5 = 0  LED OFF
+4. CounterValue 128 = 0000 000<b>1</b> = BitAdr 7 = 1  LED ON
+5. CounterValue 234 = 0101 011<b>1</b> = BitAdr 7 = 1  LED ON
 
 
 
