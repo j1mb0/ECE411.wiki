@@ -4,7 +4,7 @@ In Arduino, PWM to an LED is achieved by the following function:
 
 analogWrite(Pin, DutyCycle)
 
-<a href="https://www.arduino.cc/en/Tutorial/SecretsOfArduinoPWM> Secrets of Arduino PWM. </a> Resource used.
+<a href="https://www.arduino.cc/en/Tutorial/SecretsOfArduinoPWM"> Secrets of Arduino PWM. </a> Resource used.
 
 Where Pin the Pin number that the LED is attached to and DutyCycle is a value from 0 to 255, where 0 is 0% and 255 is 100%. Writing a value of 127 gives ~50% duty cycle, or 50% brightness. Remember, these PWM duty cycles happen around ~1000 times a second on the Arduino. That's 1 kHz. If you haven't gotten it yet, that means each millisecond 256 writes happen to the LED. I know, the horse is dead, but it has got be said that the human eye has trouble tracking these kinds of PWM cycles faster than 60 Hz. The LED Cube runs well on about 50 Hz.   
 
