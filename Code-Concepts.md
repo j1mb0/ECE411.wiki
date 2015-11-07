@@ -1,7 +1,8 @@
 # PWM - Pulse Width Modulation on LEDs
 
 In Arduino, PWM to an LED is achieved by the following function:
-analogWrite(Pin, DutyCycle);
+
+analogWrite(Pin, DutyCycle)
 
 <a href="https://www.arduino.cc/en/Tutorial/SecretsOfArduinoPWM> Secrets of Arduino PWM. </a> Resource used.
 
