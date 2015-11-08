@@ -32,7 +32,7 @@ Let me break up that DutyCycle value of 128 in binary into bits with respective 
 <tr><td>Value :</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>  
 <tr><td>BitAdr:</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr>  
 </table>
-Now we have a counter going from 0-255, and some logic that compares the largest weighted bit currently in the counter and its respective value in the DutyCycle binary. 
+Now we have a counter going from 0-255, and some logic that compares the largest weighted bit currently in the counter and writes its respective value in the DutyCycle binary out to the pin. 
 
 So for:
 
