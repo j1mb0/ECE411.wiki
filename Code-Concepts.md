@@ -12,6 +12,7 @@ Arduino PWM Duty Cycle has a resolution of 1/255. That means, there are 255 diff
 If you write a DutyCycle value of 1, you get a real duty cycle of ~0.4%.
 
 Examples:
+
 1. DutyCycle = 128: ~50.2% Duty Cycle
 2. DutyCycle =  30: ~11.8% Duty Cycle
 
