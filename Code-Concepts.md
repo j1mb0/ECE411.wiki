@@ -29,7 +29,7 @@ Weight: -  1-  2-  4-  8- 16- 32- 64-128
 Value :    0   0   0   0   0   0   0   1
 BitAdr: -  0-  1-  2-  3-  4-  5-  6-  7
   
-Now we have a counter, and some logic that compares the largest weighted bit currently in the counter and its respective value in the DutyCycle binary. 
+Now we have a counter going from 0-255, and some logic that compares the largest weighted bit currently in the counter and its respective value in the DutyCycle binary. 
 
 So for:
 
@@ -39,5 +39,9 @@ So for:
 4. CounterValue 128 = 0000 000<b>1</b> = BitAdr 7 = 1  LED ON
 5. CounterValue 234 = 0101 011<b>1</b> = BitAdr 7 = 1  LED ON
 
+If this doesn't make any sense, worry not, this is all taken care for us in the Atmega328's PWM Registers!
+
+# Programming the Atmega328 PWM Registers
+TBD
 
 
