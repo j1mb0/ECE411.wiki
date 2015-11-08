@@ -49,7 +49,7 @@ Let me look at other options:
 
 Okay, so Vin is a big deal. Here's research on this subject.
 
-# How to power:
+# Vin - Power Research:
 
 First of all, our requirements quote battery usage. How does the design of our LED array effect the battery...
 
