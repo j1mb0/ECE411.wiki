@@ -44,8 +44,8 @@ If I solve for Vout, I can find out how many LEDs I can drive in series.
 To get our LED lamp at 800 Lumens, we will need 4 of these chips + their respective components. I have not priced this out yet, but I am getting the feeling it is getting expensive ($8 at a minimum)
 
 Let me look at other options:  
-Simply building the Constant Current source ourselves using resistors and mosfets. $1 per line. Need Vin > Vout for each line.   
-<a href="http://www.luxdrive.com/content/4015-BoostPuck.pdf"> Buckpuck! </a> $$$ (~$21+) , needs digital pot to dim, and low efficiency at 5V.  
+1. Simply building the Constant Current source ourselves using resistors and mosfets. $1 per line. Need Vin > Vout for each line.   
+2. <a href="http://www.luxdrive.com/content/4015-BoostPuck.pdf"> Buckpuck! </a> $$$ (~$21+) , needs digital pot to dim, and low efficiency at 5V.  
 
 Okay, so Vin is a big deal. Here's research on this subject.
 
