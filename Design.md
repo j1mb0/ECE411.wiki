@@ -76,6 +76,8 @@ Extending this further, if we go for 4 18650 batteries, that is 4 LEDs per line.
 
 The obvious downside of using the 18650 batteries is we need to use a charging circuit. 
 
+Another downside is that these batteries are unregulated. That means you can overcharge and underdrain if you do not apply the correct logic. 
+
 ## Battery charging circuits
 
 There are really cheap single cell chargers out there using the TP4056 chip. 
