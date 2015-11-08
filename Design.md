@@ -1,3 +1,7 @@
+# Board Layout
+
+First of all, let us choose PD2 (INT0) for ECHO on the SR04 and PD3 (TIMER2 OUT B) for TRIG on the SR04. This is so we can use a Timer to trigger the range finder as well as have the ultrasonic rangefinder trigger an input when it gets a distance. We will probably not use that functionality, but it may be useful. 
+
 # LED Driver Design
 
 Helpful Instructable: 
