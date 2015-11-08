@@ -28,9 +28,9 @@ By using a timer and some comparison logic, you can get very fast PWM writes rel
 
 Let me break up that DutyCycle value of 128 in binary into bits with respective weight. 
 <table style="width:100%">
-<tr><td>Weight:</td><td>1-  2-  4-  8- 16- 32- 64-128</td></tr>  
-<tr><td>Value :</td><td>0   0   0   0   0   0   0   1</td></tr>  
-<tr><td>BitAdr:</td><td>0-  1-  2-  3-  4-  5-  6-  7</td></tr>  
+<tr><td>Weight:</td><td>1</td><td>2</td><td>4</td><td>8</td><td>16</td><td>32</td><td>64</td><td>128</td></tr>  
+<tr><td>Value :</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td><td>1</td></tr>  
+<tr><td>BitAdr:</td><td>0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr>  
 </table>
 Now we have a counter going from 0-255, and some logic that compares the largest weighted bit currently in the counter and its respective value in the DutyCycle binary. 
 
