@@ -81,6 +81,7 @@ The obvious downside of using the 18650 batteries is we need to use a charging c
 There are really cheap single cell chargers out there using the TP4056 chip. 
 <a href="http://budgetlightforum.com/node/34765"> Here's a hack that makes a dual cell charger out of two of the chips </a>
 
+Here is a less hacky way <a href="http://electronics.stackexchange.com/questions/105053/li-po-charging-circuit-question-switching-between-battery-and-power-supply"> using the MCP73833 for the battery charging chip. </a> Does this remind you guys at all of the Rocket team's battery charging circuit?
 
 # Alternatives
 
