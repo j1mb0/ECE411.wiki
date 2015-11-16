@@ -1,3 +1,20 @@
+# Thermals
+For a device like this one: http://www.diodes.com/_files/datasheets/DMN3024LSD.pdf it has a Thermal Resistance to Air (Rthja) of 100 C/W. So by the equation Tjunction = Tambient + (Power x Rthja) (Hall, Pg 503) we get a operating temperature of 95 Degrees, which is below the operational maximum but above what is recommended for commercial applications (0-70C).
+
+The NTE403 has a Rthca of 20.3. The Dual N-Channel MOSFET package described above has a Thermal Resistance from junction to case (Rthjc) of... 40? That is at least what a couple of sources hinted at (seems a little high...). Maybe some thermal grease will lower that. Anyways, now Tjunction = Tambient + (Power x (Rthjc + Rthca). Tjunction = 67, just below the commercial range. Won't be perfect, but it will be fine. 
+
+Can someone do this for the LEDs as well?
+
+# Fanout
+For our parallel circuits, is PWM from one output from the ATMEGA328 enough?
+
+5 mA @ 4.9 V source current
+Source: Figure 31-308. ATmega328: I/O Pin Output Voltage vs. Source Current (VCC = 5 V) from the atmega328 data sheet.
+
+Igs leak current on the Dual N-Channel MOSFET package = .1 mA. We are all clear for fanout. We could drive 50 of these chips. 
+
+
+
 # Board Layout
 
 First of all, let us choose PD2 (INT0) for ECHO on the SR04 and PD3 (TIMER2 OUT B) for TRIG on the SR04. This is so we can use a Timer to trigger the range finder as well as have the ultrasonic rangefinder trigger an input when it gets a distance. We will probably not use that functionality, but it may be useful. 
