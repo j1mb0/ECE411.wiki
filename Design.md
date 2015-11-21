@@ -11,7 +11,7 @@ For our parallel circuits, is PWM from one output from the ATMEGA328 enough?
 5 mA @ 4.9 V source current
 Source: Figure 31-308. ATmega328: I/O Pin Output Voltage vs. Source Current (VCC = 5 V) from the atmega328 data sheet.
 
-Igs leak current on the Dual N-Channel MOSFET package = .1 mA. We are all clear for fanout. We could drive 50 of these chips. 
+Igs leak current on the <a href="http://www.diodes.com/_files/datasheets/DMN3024LSD.pdf">Dual N-Channel MOSFET package </a> = .1 uA. We are all clear for fanout. If we put a 100k resistor on the output we get 5/100k = 50 uA. We could drive 500 of these chips. 
 
 
 
