@@ -6,6 +6,8 @@ Instructables:
 
 Data Sheets:
 
+<a href="http://media.digikey.com/pdf/Data%20Sheets/Lite-On%20PDFs/LOPL-E001W.pdf">A close approximation for the LEDs we received from China </a> 
+
 <a href="http://e-radionica.com/productdata/HCSR04.pdf"> SR04 Ultrasonic Range Finder </a>
 
 Purchase Parts: 
