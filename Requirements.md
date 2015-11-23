@@ -7,7 +7,7 @@ Current Date 10/22/2015. Version 1.0
 </p>
 <ul type="disc">
     <li>
-        Approximately 60W incandescent equivalent (850 Lumens) illumination.
+        Approximately 40W incandescent equivalent (300 Lumens) illumination.
     </li>
     <li>
         Lamp controls will be via motion detection.
@@ -42,16 +42,8 @@ Current Date 10/22/2015. Version 1.0
         </ul>
     </ul>
     <li>
-        Uses standard 120V outlet for illumination and charging of battery.
+        Uses standard 120V outlet for illumination.
     </li>
-    <ul type="circle">
-        <li>
-            Battery must last 2 hours under full illumination.
-        </li>
-        <li>
-            Battery will charge if plugged in while lamp is on or off.
-        </li>
-    </ul>
 </ul>
 <p>
     <strong>Cost</strong>
