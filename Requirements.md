@@ -1,5 +1,5 @@
 <p>
-Current Date 10/22/2015. Version 1.0 
+Current Date 11/13/2015. Version 1.5 
 </p>
 
 <p>
@@ -14,7 +14,7 @@ Current Date 10/22/2015. Version 1.0
     </li>
     <ul type="circle">
         <li>
-            Lamp response time less than 10 ms.
+            Lamp response time less than 10ms.
         </li>
     </ul>
     <li>
