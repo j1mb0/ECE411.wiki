@@ -61,3 +61,7 @@ What is the biggest time we need to keep track of? Well, if we want to measure u
 
 ## Calculating the response time of the lamp.
 If we measure a maximum of 15 inches we need at least 2.22 mS to read it. Our requirements state we want a very snappy response time of 10 mS. This means we can take 4 measurements, and average them out to filter out noise, and still have 1.2 mS left to adjust the PWM on the LED Driver, which is PLENTY of time. 
+
+## WHOOPS - We cannot meet 10 mS Requirement
+Looking at the data sheet we need to give the SR04 ultrasonic sensor a measurement cycle of 60 mS. This is because we need to wait for the echos to finish before starting another measurement cycle. So if we average 3 values, we get 60 * 3 = 180 ms response time. That should still be fast enough.
+
