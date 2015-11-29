@@ -65,3 +65,5 @@ If we measure a maximum of 15 inches we need at least 2.22 mS to read it. Our re
 ## WHOOPS - We cannot meet 10 mS Requirement
 Looking at the data sheet we need to give the SR04 ultrasonic sensor a measurement cycle of 60 mS. This is because we need to wait for the echos to finish before starting another measurement cycle. So if we average 3 values, we get 60 * 3 = 180 ms response time. That should still be fast enough.
 
+## We actually need a 16 bit counter
+Since our maximum timer value need to be greater than 60 mS, we need an increased range. If we use a 16 bit timer (2^16 * 16 uS) then we get a range of 0 us - 1 S. Not shabby. I do have our PWM LED attached to Timer 1 however, and I need to address how that will effect the PWM output.
