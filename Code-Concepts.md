@@ -47,5 +47,17 @@ If this doesn't make any sense, worry not, this is all taken care for us in the 
 
 # Programming the Atmega328 PWM Registers
 
+# Interfacing with the SR04
+All we need to do is send a 10 us pulse on the TRIG (PD3) and then wait for a rising edge on ECHO (PD2). When we get a rising edge, we start a timer and record the time that PD2 remains high. Inches = time (uS) / 148, very simple math. Let us begin with the desired resolution of the timer. 
 
+## Timers in AVR
+The datasheet has a bit steeper of a learning curve than I thought it would. Thankfully, <a href="http://extremeelectronics.co.in/avr-tutorials/avr-timers-an-introduction/"> Extreme Electronics did a good article about it </a>.
 
+Basically, we want a really low resolution. Using our 16 MHz chip we get a clock period of 62.5 nS. Remember this is an 8-bit counter so it will overflow at 255 clock cycles, or 62.5 ns * 255 = 16 uS. This might be a little short. We can use a prescaler value that will give us a coarser resolution. Let us analyze the desired resolution for our timer. 
+
+##  TANGENT Resolution of Timer
+The smallest time we need to keep track of is 10 uS, or the pulse out to the TRIG pin.
+What is the biggest time we need to keep track of? Well, if we want to measure up to 15 inches away we need to measure a ECHO pulse that is 15*148 = 2220 uS. Whoa! That is quite different resolution wise. If we use an 8-bit timer with a prescalar of 256 we get a resolution of 16 us (.11 inches and for a range of 0 - 4080 us). From the SR04 data sheet the 10uS pulse on TRIG is a minimum value, not a maximum, so this should be fine. There is no need to use a more complex 16-bit timer.  
+
+## Calculating the response time of the lamp.
+If we measure a maximum of 15 inches we need at least 2.22 mS to read it. Our requirements state we want a very snappy response time of 10 mS. This means we can take 4 measurements, and average them out to filter out noise, and still have 1.2 mS left to adjust the PWM on the LED Driver, which is PLENTY of time. 
