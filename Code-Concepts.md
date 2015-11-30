@@ -47,6 +47,10 @@ If this doesn't make any sense, worry not, this is all taken care for us in the 
 
 # Programming the Atmega328 PWM Registers
 
+Atmega328 uses timers for generating PWM signals so that the processor does not have to do any of this. It does this by comparing the current value of the timer to a PWM duty cycle stored in a specific register. While PWM can be achieved on any of the output pins on the Atmega328 only certain pins use the register timer compare method. 
+
+We are using the Timer1 OC1B pin (PB2) to drive the PWM for the LEDs. We want to setup Timer1 as non-inverting 8-bit fast PWM with no pre-scaler (full Fclk). See code for what values were written to the timer configuration registers to achieve this. 
+
 # Interfacing with the SR04
 All we need to do is send a 10 us pulse on the TRIG (PD3) and then wait for a rising edge on ECHO (PD2). When we get a rising edge, we start a timer and record the time that PD2 remains high. Inches = time (uS) / 148, very simple math. Let us begin with the desired resolution of the timer. 
 
