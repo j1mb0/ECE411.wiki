@@ -34,7 +34,7 @@ Current Date 11/13/2015. Version 1.5.5
         </ul>
     </ul>
     <li>
-        Uses standard 120V outlet for illumination.
+        Uses standard 120V outlet for power.
     </li>
 </ul>
 <p>
