@@ -8,15 +8,7 @@ Current Date 11/13/2015. Version 1.5
 <ul type="disc">
     <li>
         Approximately 40W incandescent equivalent (300 Lumens) illumination.
-    </li>
-    <li>
-        Lamp controls will be via motion detection.
-    </li>
-    <ul type="circle">
-        <li>
-            Lamp response time less than 10ms.
-        </li>
-    </ul>
+    </li>  
     <li>
         The device will be turned on and off using motion detection.
     </li>
@@ -34,7 +26,7 @@ Current Date 11/13/2015. Version 1.5
         </li>
         <ul type="square">
             <li>
-                Decreasing distance decreases illumination down to 10% of maximum.
+                Decreasing distance decreases illumination down to 0% of maximum.
             </li>
             <li>
                 Increasing distance increases illumination up to 100% of maximum.
